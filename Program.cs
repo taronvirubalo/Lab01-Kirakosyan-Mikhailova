@@ -5,4 +5,9 @@
 // Console.WriteLine($"OC: {Environment.OSVersion}");
 // Console.WriteLine($"64-битная OC: {Environment.Is64BitOperatingSystem}");
 
-Console.WriteLine($"Логических процессоров:{Environment.ProcessorCount}");
+//Console.WriteLine($"Логических процессоров:{Environment.ProcessorCount}");
+
+Console.WriteLine($"PID процесса: {Environment.ProcessId}");
+long memory = Environment.WorkingSet / 1024 / 1024;
+Console.WriteLine($"Память процесса: {memory} МБ");
+Console.ReadLine();
